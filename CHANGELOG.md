@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.3](https://github.com/compliance-framework/plugin-aws-vpc-sg-policies/compare/v0.3.2...v0.3.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#21](https://github.com/compliance-framework/plugin-aws-vpc-sg-policies/issues/21)) ([12f8145](https://github.com/compliance-framework/plugin-aws-vpc-sg-policies/commit/12f814587f3c28ad027883af6afc33457cec4dde))
+
 ## [0.3.2](https://github.com/compliance-framework/plugin-aws-vpc-sg-policies/compare/v0.3.1...v0.3.2) (2026-12-02)
 
 
