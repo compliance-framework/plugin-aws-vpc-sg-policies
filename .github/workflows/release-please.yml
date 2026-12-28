@@ -12,7 +12,7 @@ concurrency:
 
 jobs:
   release-please:
-    uses: compliance-framework/workflows/.github/workflows/release-please.yml@a7d631a9ed7e52407825e03904b15ec6715c95dc # v1.10.0
+    uses: compliance-framework/workflows/.github/workflows/release-please.yml@6d12e24b494b7a81ecc42c0f72ee19e1bb06cde8 # v1.11.1
     permissions:
       contents: read
     secrets: inherit
